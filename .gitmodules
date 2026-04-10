@@ -1,0 +1,15 @@
+[submodule "php-drupal"]
+	path = php-drupal
+	url = git@github.com:GetWebstack-public/php-drupal.git
+[submodule "php-generic"]
+	path = php-generic
+	url = git@github.com:GetWebstack-public/php-generic.git
+[submodule "php-magento"]
+	path = php-magento
+	url = git@github.com:GetWebstack-public/php-magento.git
+[submodule "php-symfony"]
+	path = php-symfony
+	url = git@github.com:GetWebstack-public/php-symfony.git
+[submodule "php-wordpress"]
+	path = php-wordpress
+	url = git@github.com:GetWebstack-public/php-wordpress.git
