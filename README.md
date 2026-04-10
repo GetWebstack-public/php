@@ -64,6 +64,7 @@ The templates are intentionally minimal — just enough to get a working server 
 |------------|-------------|
 | [.NET](https://github.com/GetWebstack-public/.NET) | Hello World templates for .NET (ASP.NET Core, Blazor, F#) |
 | [go-projects](https://github.com/GetWebstack-public/go-projects) | Hello World templates for Go backends |
+| [java](https://github.com/GetWebstack-public/java) | Hello World templates for Java and JVM languages |
 | [js-ts-backend](https://github.com/GetWebstack-public/js-ts-backend) | Hello World templates for JavaScript and TypeScript backends |
 | [js-ts-frontend](https://github.com/GetWebstack-public/js-ts-frontend) | Hello World templates for JavaScript and TypeScript frontends |
 | [python-projects](https://github.com/GetWebstack-public/python-projects) | Hello World templates for Python backends |
